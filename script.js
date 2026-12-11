@@ -1,2 +1,11 @@
-console.log("Hello from JavaScript");
-document.querySelector("h1").style.color = "red";
+const btn = document.querySelector("#theme-btn");
+
+btn.addEventListener("click", function () {
+  document.body.classList.toggle("dark");
+
+  if (document.body.classList.contains("dark")) {
+    btn.textContent = "Light mode";
+  } else {
+    btn.textContent = "Dark mode";
+  }
+});
